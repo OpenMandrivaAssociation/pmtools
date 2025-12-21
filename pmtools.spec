@@ -7,6 +7,7 @@ Group:		Development/Kernel
 Source:		http://www.lesswatts.org/patches/linux_acpi//%{name}-%{version}.tar.bz2	
 Url:		https://www.lesswatts.org
 
+BuildRequires:	make
 %description
 This is a small collection of power management test and
 investigation tools.  See http://acpi.sourceforge.net
