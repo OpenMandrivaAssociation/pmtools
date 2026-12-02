@@ -1,11 +1,11 @@
 Summary:	Tools for examining kernel ACPI tables	
 Name:		pmtools
 Version:	20071116
-Release:	9
+Release:	10
 License:	GPLv2
 Group:		Development/Kernel		
 Source:		http://www.lesswatts.org/patches/linux_acpi//%{name}-%{version}.tar.bz2	
-Url:		https://www.lesswatts.org
+Url:		https://metacpan.org/release/pmtools
 
 BuildRequires:	make
 %description
